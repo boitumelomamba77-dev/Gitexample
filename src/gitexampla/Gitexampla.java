@@ -15,7 +15,7 @@ public class Gitexampla {
      */
     public static void main(String[] args) {
         // TODO 
-        String name
+        String name;
     }
     
 }
